@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+TRAP after 28467 clock cycles
+ALL TESTS PASSED.
+$finish called at time : 285770 ns : File "/home/geco/Geco/Tec/Arqui/picorv32_project/picorv32_project.srcs/sim_1/imports/picorv32/testbench.v" Line 266
