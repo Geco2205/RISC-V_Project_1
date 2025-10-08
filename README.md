@@ -93,7 +93,7 @@ Esto debido a que el procesador inicia la ejecución en `PROGADDR_RESET = 0x0000
 - File → Dump Memory → Hexadecimal Text
 - Guardar como `firmware.hex`
 
-### Método 2: Método 2: Usando RISC-V Toolchain (Para código en C)
+### Método 2: Usando RISC-V Toolchain (Para código en C)
 
 #### Paso 1: Escribir código en C
 - Crear código en C (como ejemplo se usará uno llamado hello.c)
