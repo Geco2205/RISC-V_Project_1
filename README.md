@@ -28,7 +28,7 @@ El procesador PicoRV32 es una implementación completa de la arquitectura RISC-V
 - **4 bits parte entera con signo**: Rango [-6, +6]
 - **4 bits fraccionarios**: Resolución 1/16 = 0.0625
 - **Total**: 8 bits por valor
-- **Rango efectivo**: [-8.0, +7.9375]
+- **Rango efectivo**: [-6.0, +6.9375]
 
 ### Mapa de Memoria
 
