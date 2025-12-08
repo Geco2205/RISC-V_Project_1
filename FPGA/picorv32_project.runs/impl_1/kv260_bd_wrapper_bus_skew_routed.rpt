@@ -1,0 +1,17 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date              : Mon Dec  8 00:41:53 2025
+| Host              : DiegoReyes running 64-bit major release  (build 9200)
+| Command           : report_bus_skew -warn_on_violation -file kv260_bd_wrapper_bus_skew_routed.rpt -pb kv260_bd_wrapper_bus_skew_routed.pb -rpx kv260_bd_wrapper_bus_skew_routed.rpx
+| Design            : kv260_bd_wrapper
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : C
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+No bus skew constraints
+

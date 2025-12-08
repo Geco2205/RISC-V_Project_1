@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Dec  5 08:47:50 2025
+# Process ID         : 18476
+# Current directory  : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_proc_sys_reset_0_0_synth_1
+# Command line       : vivado.exe -log kv260_bd_proc_sys_reset_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source kv260_bd_proc_sys_reset_0_0.tcl
+# Log file           : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_proc_sys_reset_0_0_synth_1/kv260_bd_proc_sys_reset_0_0.vds
+# Journal file       : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_proc_sys_reset_0_0_synth_1\vivado.jou
+# Running On         : DiegoReyes
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16868 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 26532 MB
+# Available Virtual  : 5792 MB
+#-----------------------------------------------------------
+source kv260_bd_proc_sys_reset_0_0.tcl -notrace

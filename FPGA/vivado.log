@@ -1,0 +1,886 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Dec  5 06:54:14 2025
+# Process ID         : 23880
+# Current directory  : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent23184 C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.xpr
+# Log file           : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/vivado.log
+# Journal file       : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project\vivado.jou
+# Running On         : DiegoReyes
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16868 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 26532 MB
+# Available Virtual  : 13221 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.0\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.1\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from '/home/geco/Geco/Tec/Arqui/picorv32_project' since last save.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.6\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.7\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.4\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.5\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu1500\1.2\board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\scu35\1.0\board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\v80\1.0\board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\2.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.4\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.6\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.7\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu110\1.4\board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.0\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.3\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.4\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu128\production\1.0\board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu129\production\1.0\board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu1525\1.3\board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.0\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.1\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.2\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_rfsoc\1.0\board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.0\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.1\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.2\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\2.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.3\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.0\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.1\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.2\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.0\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.1\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.2\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.2\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.3\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.4\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1275\1.0\board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1285\1.0\board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208\production\2.0\board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208ld\production\2.0\board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216\production\2.0\board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216ld\production\2.0\board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670\2.0\board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670ld\1.0\board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.0\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.1\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.6\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.7\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.4\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.5\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu1500\1.2\board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\scu35\1.0\board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\v80\1.0\board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\2.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.4\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.6\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.7\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu110\1.4\board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.0\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.3\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.4\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu128\production\1.0\board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu129\production\1.0\board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu1525\1.3\board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.0\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.1\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.2\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_rfsoc\1.0\board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.0\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.1\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.2\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\2.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 1616.262 ; gain = 237.414
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.0\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.1\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.6\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.7\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.4\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.5\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu1500\1.2\board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\scu35\1.0\board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\v80\1.0\board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\2.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.4\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.6\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.7\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu110\1.4\board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.0\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.3\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.4\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu128\production\1.0\board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu129\production\1.0\board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu1525\1.3\board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.0\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.1\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.2\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_rfsoc\1.0\board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.0\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.1\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.2\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\2.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.3\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.0\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.1\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.2\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.0\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.1\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.2\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.2\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.3\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.4\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1275\1.0\board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1285\1.0\board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208\production\2.0\board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208ld\production\2.0\board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216\production\2.0\board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216ld\production\2.0\board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670\2.0\board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670ld\1.0\board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.0\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.1\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.6\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.7\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.4\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.5\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu1500\1.2\board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\scu35\1.0\board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\v80\1.0\board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\2.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.4\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.6\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.7\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu110\1.4\board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.0\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.3\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.4\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu128\production\1.0\board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu129\production\1.0\board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu1525\1.3\board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.0\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.1\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.2\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_rfsoc\1.0\board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.0\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.1\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.2\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\2.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at C:/Xilinx/2025.1/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+set_property board_part xilinx.com:kv260_som:part0:1.4 [current_project]
+WARNING: [Project 1-153] The current project device 'xc7vx485tffg1157-1' does not match with the device on the 'XILINX.COM:KV260_SOM:PART0:1.4' board part. A device change to match the device on 'XILINX.COM:KV260_SOM:PART0:1.4' board part is being done. Please upgrade the IP in the project via the upgrade_ip command or by selecting Reports => Reports IP Status.
+INFO: [Project 1-152] Project part set to zynquplus (xck26-sfvc784-2lv-c)
+reset_property board_connections [get_projects picorv32_project]
+set_property top system_top [current_fileset]
+launch_runs synth_1 -jobs 16
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\design_1\design_1.bd> 
+Verilog Output written to : c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/design_1/synth/design_1.v
+Verilog Output written to : c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/design_1/sim/design_1.v
+Verilog Output written to : c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+Exporting to file c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/design_1/synth/design_1.hwdef
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Fri Dec  5 06:59:41 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/runme.log
+launch_runs: Time (s): cpu = 00:00:03 ; elapsed = 00:00:14 . Memory (MB): peak = 2082.531 ; gain = 20.535
+launch_runs impl_1 -jobs 16
+[Fri Dec  5 07:00:43 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/impl_1/runme.log
+set_property top t_lut_multi_top [current_fileset]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+# agrega y etiqueta el .hex
+add_files -norecurse firmware.hex
+ERROR: [Vivado 12-172] File or Directory 'firmware.hex' does not exist
+reset_run synth_1
+INFO: [Project 1-1160] Copying file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/system_top.dcp to C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+launch_runs synth_1 -jobs 16
+[Fri Dec  5 07:11:25 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 16
+[Fri Dec  5 07:12:27 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/impl_1/runme.log
+set_property top system_top [current_fileset]
+reset_run impl_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/utils_1/imports/synth_1/system_top.dcp with file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/t_lut_multi_top.dcp
+launch_runs synth_1 -jobs 16
+[Fri Dec  5 07:16:23 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 16
+[Fri Dec  5 07:17:37 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.025 . Memory (MB): peak = 3043.383 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1235 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 3043.383 ; gain = 0.000
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.202 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.350 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.358 . Memory (MB): peak = 3043.383 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 3379.176 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 8 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 2 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 2 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 4 instances
+
+open_run: Time (s): cpu = 00:00:23 ; elapsed = 00:00:18 . Memory (MB): peak = 3995.438 ; gain = 1900.727
+open_report: Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 4268.309 ; gain = 101.062
+WARNING: [Timing 38-313] There are no user specified timing constraints. Timing constraints are needed for proper timing analysis.
+create_bd_design "kv260_bd"
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:zynq_ultra_ps_e:3.5 zynq_ultra_ps_e_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:zynq_ultra_ps_e -config {apply_board_preset "1" }  [get_bd_cells zynq_ultra_ps_e_0]
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+save_bd_design
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+Wrote  : <C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/ui/bd_d1b64bc0.ui> 
+set_property source_mgmt_mode All [current_project]
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xck26-sfvc784-2LV-c
+Top: system_top
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22348
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 5014.117 ; gain = 435.238
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'system_top' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'picorv32' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:62]
+	Parameter ENABLE_COUNTERS bound to: 1'b1 
+	Parameter ENABLE_COUNTERS64 bound to: 1'b1 
+	Parameter ENABLE_REGS_16_31 bound to: 1'b1 
+	Parameter ENABLE_REGS_DUALPORT bound to: 1'b1 
+	Parameter LATCHED_MEM_RDATA bound to: 1'b0 
+	Parameter TWO_STAGE_SHIFT bound to: 1'b1 
+	Parameter BARREL_SHIFTER bound to: 1'b0 
+	Parameter TWO_CYCLE_COMPARE bound to: 1'b0 
+	Parameter TWO_CYCLE_ALU bound to: 1'b0 
+	Parameter COMPRESSED_ISA bound to: 1'b0 
+	Parameter CATCH_MISALIGN bound to: 1'b1 
+	Parameter CATCH_ILLINSN bound to: 1'b1 
+	Parameter ENABLE_PCPI bound to: 1'b1 
+	Parameter ENABLE_MUL bound to: 1'b1 
+	Parameter ENABLE_FAST_MUL bound to: 1'b0 
+	Parameter ENABLE_DIV bound to: 1'b1 
+	Parameter ENABLE_IRQ bound to: 1'b0 
+	Parameter ENABLE_IRQ_QREGS bound to: 1'b0 
+	Parameter ENABLE_IRQ_TIMER bound to: 1'b0 
+	Parameter ENABLE_TRACE bound to: 1'b0 
+	Parameter REGS_INIT_ZERO bound to: 1'b0 
+	Parameter MASKED_IRQ bound to: 0 - type: integer 
+	Parameter LATCHED_IRQ bound to: -1 - type: integer 
+	Parameter PROGADDR_RESET bound to: 0 - type: integer 
+	Parameter PROGADDR_IRQ bound to: 16 - type: integer 
+	Parameter STACKADDR bound to: 12288 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'picorv32_pcpi_mul' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2197]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2228]
+INFO: [Synth 8-6155] done synthesizing module 'picorv32_pcpi_mul' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2197]
+INFO: [Synth 8-6157] synthesizing module 'picorv32_pcpi_div' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2420]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2445]
+INFO: [Synth 8-6155] done synthesizing module 'picorv32_pcpi_div' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2420]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:331]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1268]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1314]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1314]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1497]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1497]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1583]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1583]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1583]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1583]
+WARNING: [Synth 8-151] case item 1'b0 is unreachable [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1583]
+INFO: [Synth 8-6155] done synthesizing module 'picorv32' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:62]
+WARNING: [Synth 8-7071] port 'mem_la_read' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'mem_la_write' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'mem_la_addr' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'mem_la_wdata' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'mem_la_wstrb' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'trace_valid' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7071] port 'trace_data' of module 'picorv32' is unconnected for instance 'cpu' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+WARNING: [Synth 8-7023] instance 'cpu' of module 'picorv32' has 27 connections declared, but only 20 given [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:33]
+INFO: [Synth 8-6157] synthesizing module 't_lut_wrapper' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/t_lut_wrapper.v:5]
+INFO: [Synth 8-6157] synthesizing module 't_lut_multi_top' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/t_lut_multi_top.v:22]
+INFO: [Synth 8-6157] synthesizing module 'lut_bank' [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/lut_bank.v:22]
+	Parameter NUM_FUNCTIONS bound to: 3 - type: integer 
+	Parameter D_LUT_DEPTH bound to: 27 - type: integer 
+	Parameter E_LUT_DEPTH bound to: 209 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ERROR_WIDTH bound to: 6 - type: integer 
+	Parameter FUNC_SEL_WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'lut_bank' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/lut_bank.v:22]
+INFO: [Synth 8-6155] done synthesizing module 't_lut_multi_top' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/t_lut_multi_top.v:22]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/t_lut_wrapper.v:83]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/t_lut_wrapper.v:103]
+INFO: [Synth 8-6155] done synthesizing module 't_lut_wrapper' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/t_lut_wrapper.v:5]
+WARNING: [Synth 8-11581] system task call 'finish' not supported [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:83]
+WARNING: [Synth 8-11581] system task call 'finish' not supported [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:122]
+INFO: [Synth 8-6155] done synthesizing module 'system_top' (0#1) [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/system_top.v:1]
+WARNING: [Synth 8-6014] Unused sequential element pcpi_ready_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2309]
+WARNING: [Synth 8-6014] Unused sequential element pcpi_wr_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:2466]
+WARNING: [Synth 8-6014] Unused sequential element mem_la_firstword_reg_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:392]
+WARNING: [Synth 8-6014] Unused sequential element last_mem_valid_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:393]
+WARNING: [Synth 8-6014] Unused sequential element next_insn_opcode_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:433]
+WARNING: [Synth 8-6014] Unused sequential element mem_la_secondword_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:571]
+WARNING: [Synth 8-6014] Unused sequential element prefetched_high_word_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:572]
+WARNING: [Synth 8-6014] Unused sequential element q_ascii_instr_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:779]
+WARNING: [Synth 8-6014] Unused sequential element q_insn_imm_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:780]
+WARNING: [Synth 8-6014] Unused sequential element q_insn_opcode_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:781]
+WARNING: [Synth 8-6014] Unused sequential element q_insn_rs1_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:782]
+WARNING: [Synth 8-6014] Unused sequential element q_insn_rs2_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:783]
+WARNING: [Synth 8-6014] Unused sequential element q_insn_rd_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:784]
+WARNING: [Synth 8-6014] Unused sequential element dbg_next_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:785]
+WARNING: [Synth 8-6014] Unused sequential element dbg_valid_insn_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:788]
+WARNING: [Synth 8-6014] Unused sequential element cached_ascii_instr_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:793]
+WARNING: [Synth 8-6014] Unused sequential element cached_insn_imm_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:794]
+WARNING: [Synth 8-6014] Unused sequential element cached_insn_opcode_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:796]
+WARNING: [Synth 8-6014] Unused sequential element cached_insn_rs1_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:799]
+WARNING: [Synth 8-6014] Unused sequential element cached_insn_rs2_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:800]
+WARNING: [Synth 8-6014] Unused sequential element cached_insn_rd_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:801]
+WARNING: [Synth 8-6014] Unused sequential element dbg_insn_addr_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:805]
+WARNING: [Synth 8-6014] Unused sequential element clear_prefetched_high_word_q_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1293]
+WARNING: [Synth 8-6014] Unused sequential element set_mem_do_rinst_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1406]
+WARNING: [Synth 8-6014] Unused sequential element set_mem_do_rdata_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1407]
+WARNING: [Synth 8-6014] Unused sequential element set_mem_do_wdata_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1408]
+WARNING: [Synth 8-6014] Unused sequential element alu_out_0_q_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1410]
+WARNING: [Synth 8-6014] Unused sequential element alu_wait_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1413]
+WARNING: [Synth 8-6014] Unused sequential element alu_wait_2_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1414]
+WARNING: [Synth 8-6014] Unused sequential element dbg_rs1val_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1417]
+WARNING: [Synth 8-6014] Unused sequential element dbg_rs2val_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1418]
+WARNING: [Synth 8-6014] Unused sequential element dbg_rs1val_valid_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1419]
+WARNING: [Synth 8-6014] Unused sequential element dbg_rs2val_valid_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1420]
+WARNING: [Synth 8-6014] Unused sequential element next_irq_pending_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1440]
+WARNING: [Synth 8-6014] Unused sequential element decoder_trigger_q_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1447]
+WARNING: [Synth 8-6014] Unused sequential element decoder_pseudo_trigger_q_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1449]
+WARNING: [Synth 8-6014] Unused sequential element latched_trace_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1465]
+WARNING: [Synth 8-6014] Unused sequential element irq_active_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1471]
+WARNING: [Synth 8-6014] Unused sequential element irq_delay_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1472]
+WARNING: [Synth 8-6014] Unused sequential element irq_mask_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1473]
+WARNING: [Synth 8-6014] Unused sequential element irq_state_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1475]
+WARNING: [Synth 8-6014] Unused sequential element timer_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1477]
+WARNING: [Synth 8-6014] Unused sequential element current_pc_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1495]
+WARNING: [Synth 8-6014] Unused sequential element irq_pending_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1963]
+WARNING: [Synth 8-6014] Unused sequential element trace_valid_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/picorv32/picorv32.v:1452]
+WARNING: [Synth 8-6014] Unused sequential element ena_valid_s1_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/t_lut_multi_top.v:166]
+WARNING: [Synth 8-6014] Unused sequential element ena_valid_s2_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/t_lut_multi_top.v:227]
+WARNING: [Synth 8-6014] Unused sequential element ena_valid_s3_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/imports/TLUT/t_lut_multi_top.v:262]
+WARNING: [Synth 8-6014] Unused sequential element pcpi_ready_reg was removed.  [C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/new/t_lut_wrapper.v:96]
+WARNING: [Synth 8-7129] Port pcpi_insn[31] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[30] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[29] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[28] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[27] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[26] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[25] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[24] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[23] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[22] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[21] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[20] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[19] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[18] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[17] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[16] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[15] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[11] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[10] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[9] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[8] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[7] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[31] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[30] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[29] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[28] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[27] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[26] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[25] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[24] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[23] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[22] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[21] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[20] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[19] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[18] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[17] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[16] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[15] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[14] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[13] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[12] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[11] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[10] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[9] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs1[8] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[31] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[30] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[29] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[28] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[27] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[26] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[25] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[24] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[23] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[22] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[21] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[20] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[19] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[18] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[17] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[16] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[15] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[14] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[13] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[12] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[11] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[10] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[9] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[8] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[7] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[6] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[5] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[4] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[3] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[2] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[1] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_rs2[0] in module t_lut_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[24] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[23] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[22] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[21] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[20] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[19] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[18] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[17] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[16] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[15] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[11] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[10] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[9] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[8] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[7] in module picorv32_pcpi_div is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[24] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[23] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[22] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[21] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[20] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[19] in module picorv32_pcpi_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pcpi_insn[18] in module picorv32_pcpi_mul is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 5258.781 ; gain = 679.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 5276.605 ; gain = 697.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 5276.605 ; gain = 697.727
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 5276.605 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 5373.555 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 5532.977 ; gain = 954.098
+27 Infos, 167 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 5532.977 ; gain = 954.098
+open_bd_design {C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd}
+create_bd_cell -type module -reference system_top system_top_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'resetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'resetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'resetn'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'clk' has no FREQ_HZ parameter.
+connect_bd_net [get_bd_pins system_top_0/clk] [get_bd_pins zynq_ultra_ps_e_0/pl_clk0]
+connect_bd_net [get_bd_pins system_top_0/resetn] [get_bd_pins zynq_ultra_ps_e_0/pl_resetn0]
+make_wrapper -files [get_files C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd] -top
+WARNING: [BD 41-2670] Found an incomplete address path from address space '/zynq_ultra_ps_e_0/Data' to master interface '/zynq_ultra_ps_e_0/M_AXI_HPM0_FPD'. Please either complete or remove this path to resolve.
+WARNING: [BD 41-2670] Found an incomplete address path from address space '/zynq_ultra_ps_e_0/Data' to master interface '/zynq_ultra_ps_e_0/M_AXI_HPM1_FPD'. Please either complete or remove this path to resolve.
+ERROR: [BD 41-758] The following clock pins are not connected to a valid clock source: 
+/zynq_ultra_ps_e_0/maxihpm0_fpd_aclk
+/zynq_ultra_ps_e_0/maxihpm1_fpd_aclk
+
+ERROR: [BD 41-1031] Hdl Generation failed for the IP Integrator design C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd 
+ERROR: [Common 17-39] 'make_wrapper' failed due to earlier errors.
+WARNING: [IP_Flow 19-474] Invalid Parameter 'Component_Name'
+startgroup
+set_property -dict [list \
+  CONFIG.PSU__USE__M_AXI_GP0 {0} \
+  CONFIG.PSU__USE__M_AXI_GP1 {0} \
+] [get_bd_cells zynq_ultra_ps_e_0]
+endgroup
+validate_bd_design
+CRITICAL WARNING: [BD 41-1348] Reset pin /system_top_0/resetn (associated clock /system_top_0/clk) is connected to asynchronous reset source /zynq_ultra_ps_e_0/pl_resetn0.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /zynq_ultra_ps_e_0/pl_clk0.
+make_wrapper -files [get_files C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd] -top
+INFO: [BD 41-1662] The design 'kv260_bd.bd' is already validated. Therefore parameter propagation will not be re-run.
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+Wrote  : <C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/ui/bd_d1b64bc0.ui> 
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/sim/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+add_files -norecurse c:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+set_property top kv260_bd_wrapper [current_fileset]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/utils_1/imports/synth_1/system_top.dcp with file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/system_top.dcp
+launch_runs synth_1 -jobs 16
+INFO: [BD 41-1662] The design 'kv260_bd.bd' is already validated. Therefore parameter propagation will not be re-run.
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/sim/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+INFO: [xilinx.com:ip:zynq_ultra_ps_e:3.5-0] kv260_bd_zynq_ultra_ps_e_0_0: 
+Changes in your design (including the PCW configuration settings) are not automatically exported from Vivado to Amd's SDK, Petalinux or Yocto.
+This is by design to avoid disrupting existing embedded development efforts. To have any changes of your design taking effect in the embedded software flow please export your
+design by going through Vivado's main menu, click on File, then Export finally select Export Hardware, please ensure you click on the Include BitStream option.
+The auto-generated HDF file is all you need to import in Amd's SDK, Petalinux or Yocto for your changes to be reflected in the Embedded Software Flow.
+For more information, please consult PG201, section: Exporting PCW Settings to Embedded Software Flows
+INFO: [PSU-0] Address Range of DDR (0x7ff00000 to 0x7fffffff) is reserved by PMU for internal purpose.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block zynq_ultra_ps_e_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_top_0 .
+Exporting to file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hw_handoff/kv260_bd.hwh
+Generated Hardware Definition File C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.hwdef
+ERROR: [Vivado 12-4756] Launch of runs aborted due to earlier errors while preparing sub-designs for run execution.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_0
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+endgroup
+connect_bd_net [get_bd_pins proc_sys_reset_0/slowest_sync_clk] [get_bd_pins zynq_ultra_ps_e_0/pl_clk0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_0
+INFO: [BD 5-1043] It is recommended to use inline hdl version xilinx.com:inline_hdl:ilvector_logic:1.0 for the IP type xilinx.com:ip:util_vector_logic:2.0 for improved performance and reduced disk space. IPs with VLNV xilinx.com:ip:util_vector_logic:2.0 will not be supported from release 2025.2. More information on inline hdl IP is available in UG994 
+endgroup
+connect_bd_net [get_bd_pins util_vector_logic_0/Op1] [get_bd_pins util_vector_logic_0/Op2]
+delete_bd_objs [get_bd_nets Net]
+connect_bd_net [get_bd_pins util_vector_logic_0/Op1] [get_bd_pins zynq_ultra_ps_e_0/pl_resetn0]
+connect_bd_net [get_bd_pins util_vector_logic_0/Op2] [get_bd_pins proc_sys_reset_0/ext_reset_in]
+delete_bd_objs [get_bd_nets Net]
+connect_bd_net [get_bd_pins util_vector_logic_0/Res] [get_bd_pins proc_sys_reset_0/ext_reset_in]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0
+INFO: [BD 5-1043] It is recommended to use inline hdl version xilinx.com:inline_hdl:ilconstant:1.0 for the IP type xilinx.com:ip:xlconstant:1.1 for improved performance and reduced disk space. IPs with VLNV xilinx.com:ip:xlconstant:1.1 will not be supported from release 2025.2. More information on inline hdl IP is available in UG994 
+endgroup
+connect_bd_net [get_bd_pins xlconstant_0/dout] [get_bd_pins proc_sys_reset_0/dcm_locked]
+validate_bd_design
+CRITICAL WARNING: [BD 41-1347] Reset pin /system_top_0/resetn (associated clock /system_top_0/clk) is connected to asynchronous reset source /zynq_ultra_ps_e_0/pl_resetn0.
+This may prevent design from meeting timing. Instead it should be connected to reset source /proc_sys_reset_0/peripheral_aresetn.
+ERROR: [xilinx.com:ip:util_vector_logic:2.0-10] /util_vector_logic_0: Both input pins Op1 and Op2 of ip "/util_vector_logic_0" must be connected 
+ERROR: [Common 17-39] 'validate_bd_design' failed due to earlier errors.
+startgroup
+set_property -dict [list \
+  CONFIG.C_OPERATION {not} \
+  CONFIG.C_SIZE {1} \
+] [get_bd_cells util_vector_logic_0]
+endgroup
+delete_bd_objs [get_bd_nets zynq_ultra_ps_e_0_pl_resetn0]
+connect_bd_net [get_bd_pins zynq_ultra_ps_e_0/pl_resetn0] [get_bd_pins util_vector_logic_0/Op1]
+connect_bd_net [get_bd_pins proc_sys_reset_0/peripheral_aresetn] [get_bd_pins system_top_0/resetn]
+validate_bd_design
+make_wrapper -files [get_files C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd] -top
+INFO: [BD 41-1662] The design 'kv260_bd.bd' is already validated. Therefore parameter propagation will not be re-run.
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+Wrote  : <C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/ui/bd_d1b64bc0.ui> 
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/sim/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+ERROR: [Common 17-39] 'get_property' failed due to earlier errors.
+ERROR: [BD 41-1273] Error running can_apply_rule TCL procedure: ERROR: [Common 17-39] 'get_property' failed due to earlier errors.
+    ::xilinx.com_bd_rule_zynq_ultra_ps_e::can_apply_rule Line 22
+make_wrapper -files [get_files C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd] -top
+INFO: [BD 41-1662] The design 'kv260_bd.bd' is already validated. Therefore parameter propagation will not be re-run.
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/sim/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+update_module_reference kv260_bd_system_top_0_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'resetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'resetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'resetn'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'resetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'resetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'resetn'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'clk' has no FREQ_HZ parameter.
+Upgrading 'C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd'
+INFO: [IP_Flow 19-3420] Updated kv260_bd_system_top_0_0 to use current project options
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+Wrote  : <C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/ui/bd_d1b64bc0.ui> 
+launch_runs synth_1 -jobs 16
+Wrote  : <C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\bd\kv260_bd\kv260_bd.bd> 
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/sim/kv260_bd.v
+Verilog Output written to : C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hdl/kv260_bd_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_top_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_vector_logic_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+Exporting to file C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/hw_handoff/kv260_bd.hwh
+Generated Hardware Definition File C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.gen/sources_1/bd/kv260_bd/synth/kv260_bd.hwdef
+[Fri Dec  5 08:47:45 2025] Launched kv260_bd_zynq_ultra_ps_e_0_0_synth_1, kv260_bd_proc_sys_reset_0_0_synth_1, kv260_bd_system_top_0_0_synth_1, kv260_bd_util_vector_logic_0_0_synth_1...
+Run output will be captured here:
+kv260_bd_zynq_ultra_ps_e_0_0_synth_1: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_zynq_ultra_ps_e_0_0_synth_1/runme.log
+kv260_bd_proc_sys_reset_0_0_synth_1: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_proc_sys_reset_0_0_synth_1/runme.log
+kv260_bd_system_top_0_0_synth_1: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_system_top_0_0_synth_1/runme.log
+kv260_bd_util_vector_logic_0_0_synth_1: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/kv260_bd_util_vector_logic_0_0_synth_1/runme.log
+[Fri Dec  5 08:47:45 2025] Launched synth_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/synth_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.gen\sources_1\bd\kv260_bd\hdl\kv260_bd_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\t_lut_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\ldrv2\Downloads\picorv32_project\picorv32_project\picorv32_project.srcs\sources_1\new\system_top.v:]
+ERROR: [Common 17-180] Spawn failed: La operación se completó correctamente.
+
+launch_runs impl_1 -jobs 16
+[Fri Dec  5 08:50:08 2025] Launched impl_1...
+Run output will be captured here: C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.runs/impl_1/runme.log
+current_design impl_1
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/Users/ldrv2/Downloads/picorv32_project/picorv32_project/picorv32_project.srcs/sources_1/bd/kv260_bd/kv260_bd.bd]
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 5768.902 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1230 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 5768.902 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.286 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 5783.766 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 5783.766 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 5793.230 ; gain = 26.938
+report_utilization -name utilization_1
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  5 09:31:48 2025...

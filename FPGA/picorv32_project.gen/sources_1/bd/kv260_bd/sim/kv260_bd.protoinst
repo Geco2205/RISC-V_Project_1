@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"kv260_bd": {
+			"proto_instances": {
+			}
+		}
+	}
+}
