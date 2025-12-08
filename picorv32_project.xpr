@@ -59,7 +59,7 @@
     <Option Name="IPUserFilesDir" Val="$PIPUSERFILESDIR"/>
     <Option Name="IPStaticSourceDir" Val="$PIPUSERFILESDIR/ipstatic"/>
     <Option Name="EnableBDX" Val="FALSE"/>
-    <Option Name="WTXSimLaunchSim" Val="19"/>
+    <Option Name="WTXSimLaunchSim" Val="22"/>
     <Option Name="WTModelSimLaunchSim" Val="0"/>
     <Option Name="WTQuestaLaunchSim" Val="0"/>
     <Option Name="WTIesLaunchSim" Val="0"/>
@@ -99,51 +99,6 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/TLUT/src/d_lut.v">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/d_lut.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/TLUT/src/t_lut_top.v">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/t_lut_top.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/TLUT/src/address_corrector.v">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/address_corrector.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/TLUT/src/e_lut.v">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/e_lut.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/TLUT/src/threshold_comparators.v">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/threshold_comparators.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/new/t_lut_wrapper.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -158,19 +113,19 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/d_lut.v">
+      <File Path="$PSRCDIR/sources_1/imports/TLUT/t_lut_multi_top.v">
         <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/d_lut.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/t_lut_multi_top.v"/>
+          <Attr Name="ImportTime" Val="1764912598"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/e_lut.v">
+      <File Path="$PSRCDIR/sources_1/imports/TLUT/lut_bank.v">
         <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/src/e_lut.v"/>
-          <Attr Name="ImportTime" Val="1759992350"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/TLUT/lut_bank.v"/>
+          <Attr Name="ImportTime" Val="1764912598"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>

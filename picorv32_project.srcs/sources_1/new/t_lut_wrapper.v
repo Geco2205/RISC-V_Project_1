@@ -67,13 +67,22 @@ module t_lut_wrapper (
     wire       tlut_ready;       // T-LUT listo (si es combinacional = 1)
     
     // Instancia del T-LUT
-    t_lut_top u_tlut (
+    t_lut_multi_top u_tlut (
         .clk(clk),
-        .rst_n(resetn),          // Reset activo bajo
-        .x_in(tlut_x),           // Entrada Q4.4
-        .sigmoid_out(tlut_y),    // Salida Q1.7
-        .valid_out(tlut_valid)             // No usamos valid_out por ahora
-        // .func_sel(func_sel)   // Descomentar cuando T-LUT sea reconfigurable
+        .rst_n(resetn),
+        .func_sel(func_sel),         // Selector de función
+        .x_in(tlut_x),
+        .input_valid(1'b1),          // Siempre válido
+        .y_out(tlut_y),              // Renombrado de sigmoid_out
+        .valid_out(tlut_valid),
+        
+        // Interfaz de configuración (sin usar por ahora)
+        .config_en(1'b0),
+        .config_d_lut(1'b0),
+        .config_func(2'b0),
+        .config_addr(8'b0),
+        .config_data_d(8'b0),
+        .config_data_e(6'b0)
     );
     
     // Asumimos que T-LUT es combinacional o toma 1 ciclo
@@ -100,8 +109,6 @@ module t_lut_wrapper (
         end
     end
     
-    // Lógica de siguiente estado
-    // Lógica de siguiente estado
     // Lógica de siguiente estado
     always @(*) begin
         next_state = state;

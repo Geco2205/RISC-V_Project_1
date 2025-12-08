@@ -12,11 +12,8 @@ Time Resolution for simulation is 1ps
 Compiling module xil_defaultlib.picorv32_pcpi_mul
 Compiling module xil_defaultlib.picorv32_pcpi_div
 Compiling module xil_defaultlib.picorv32(ENABLE_PCPI=1'b1,ENABLE...
-Compiling module xil_defaultlib.address_corrector
-Compiling module xil_defaultlib.threshold_comparators
-Compiling module xil_defaultlib.d_lut
-Compiling module xil_defaultlib.e_lut
-Compiling module xil_defaultlib.t_lut_top
+Compiling module xil_defaultlib.lut_bank
+Compiling module xil_defaultlib.t_lut_multi_top
 Compiling module xil_defaultlib.t_lut_wrapper
 Compiling module xil_defaultlib.system_top
 Compiling module xil_defaultlib.tb_system

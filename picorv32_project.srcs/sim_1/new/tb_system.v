@@ -74,11 +74,11 @@ module tb_system;
                          $time, uut.pcpi_rs1[7:0]);
             end
             if (uut.u_tlut_wrapper.is_tanh) begin
-                $display("[%t] TANH executed (not functional): input=0x%h", 
+                $display("[%t] TANH executed : input=0x%h", 
                          $time, uut.pcpi_rs1[7:0]);
             end
             if (uut.u_tlut_wrapper.is_exp) begin
-                $display("[%t] EXP executed (not functional): input=0x%h", 
+                $display("[%t] EXP executed : input=0x%h", 
                          $time, uut.pcpi_rs1[7:0]);
             end
         end
