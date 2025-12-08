@@ -1,140 +1,173 @@
-# PicoRV32 - Proyecto de Procesador RISC-V
+# Extending T-LUT with Configurable Memory for Flexible Non-Linear Functions on RISC-V
 
-Este proyecto implementa un sistema basado en el procesador **PicoRV32** (diseñado por Claire Xenia Wolf / YosysHQ) junto con un programa de prueba que procesa vectores de 1024 elementos en formato de punto fijo Q4.4.
+## Overview
 
-## Créditos
+This project presents a configurable T-LUT (Twofold Lookup Table) architecture with runtime-programmable memory banks enabling arbitrary nonlinear function approximation. The design integrates with a RISC-V processor (PicoRV32) via custom instructions, demonstrating practical hardware acceleration for deep learning activation functions.
 
-Este proyecto utiliza el núcleo del procesador **PicoRV32** desarrollado por Claire Xenia Wolf:
-- Repositorio original: https://github.com/YosysHQ/picorv32
-- Licencia: ISC License
-- Copyright (C) 2015 Claire Xenia Wolf
+## Key Features
 
-El procesador PicoRV32 es una implementación completa de la arquitectura RISC-V RV32I/RV32E, diseñada para ser compacta y sintetizable en FPGAs.
+- **Multi-function support:** Sigmoid, Tanh, and Exponential functions
+- **Configurable architecture:** 47% area savings over separate fixed-function units
+- **RISC-V integration:** Custom instructions via PCPI (Pico Co-Processor Interface)
+- **High performance:** 7.95×–10.87× speedup over software implementations
+- **Low resource usage:** 3,986 LUTs (3.4% utilization on AMD Kria KV260)
+- **High accuracy:** <2% approximation error across all functions
 
-## Descripción del Proyecto
+## Architecture
 
-### Componentes principales:
+### T-LUT Multi-Function Unit
+- **4-stage pipeline:** 5 clock cycles total latency
+- **Fixed-point arithmetic:** Q4.4 input format, Q1.7 output format
+- **Dual-table compression:** d-LUT (coarse quantization) + e-LUT (fine correction)
+- **Function-specific optimizations:** Symmetry exploitation and domain mapping
 
-1. **Procesador PicoRV32**: Core RISC-V RV32I configurado con:
-   - Multiplicación habilitada (`ENABLE_MUL = 1`)
-   - División habilitada (`ENABLE_DIV = 1`)
-   - Interrupciones habilitadas (`ENABLE_IRQ = 1`)
-   - Dirección de reset: `0x00000000`
+### Memory Organization
+- **3 function banks:** Separate storage for sigmoid, tanh, and exponential
+- **d-LUT:** 3 functions × 27 entries × 8 bits
+- **e-LUT:** 3 functions × 209 entries × 6 bits
+- **Total storage:** 4,410 bits + 384 bits overhead
 
-2. **Programa de prueba**: Procesa 1024 elementos almacenados en memoria, realizando operaciones matemáticas en formato Q4.4.
+### RISC-V Integration
+- **Custom instructions:**
+  - `SIGMOID rd, rs1` (opcode: 0x00050A8B)
+  - `TANH rd, rs1` (opcode: 0x0005160B)
+  - `EXP rd, rs1` (opcode: 0x0005268B)
+- **PCPI protocol:** Loose coupling with PicoRV32 core
+- **6-cycle latency:** 4 cycles T-LUT + 2 cycles PCPI overhead
 
-### Formato Q4.4
-
-- **4 bits parte entera con signo**: Rango [-6, +6]
-- **4 bits fraccionarios**: Resolución 1/16 = 0.0625
-- **Total**: 8 bits por valor
-- **Rango efectivo**: [-6.0, +6.9375]
-
-### Mapa de Memoria
-
-```bash
-0x00000000 - 0x000007FF : Código del programa (.text)
-0x00001000 - 0x000013FF : Vector de entrada (1024 bytes)
-0x00001400 - 0x000017FF : Vector de salida (1024 bytes)
-0x00003000              : Stack pointer inicial
-0x20000000              : Dirección de señal de éxito (testbench)
+## Repository Structure
 ```
-## Requisitos
-
-### Para simulación:
-- Vivado Simulator
-
-### Para generar firmware - Opción 1 (RARS):
-- RARS (RISC-V Assembler and Runtime Simulator)
-- Disponible en: https://github.com/TheThirdOne/rars
-
-### Para generar firmware - Opción 2 (Toolchain):
-- RISC-V GNU Toolchain: `riscv32-unknown-elf-gcc`
-- Python 3.x
-- Script `makehex.py` (incluido en repositorio PicoRV32)
-
-## Cómo Ejecutar el Procesador
-
-### Simulación con Vivado:
-- Crear proyecto en Vivado
-- Agregar archivos: `picorv32.v`, `testbench.v`
-- Agregar `firmware.hex` a la carpeta firmware ubicada en la carpeta de simulación de Vivado
-- Run Simulation
-- Restart
-- Run all
-
-### Salida esperada
-```bash
-TRAP after XXXX clock cycles
-ALL TESTS PASSED.
+.
+├── rtl/
+│   ├── lut_bank.v              # Configurable memory banks
+│   ├── t_lut_multi_top.v       # Multi-function T-LUT top module
+│   ├── t_lut_wrapper.v         # PCPI interface wrapper
+│   └── system_top.v            # Complete system integration
+├── sim/
+│   ├── tb_system.v             # System testbench
+│   └── test_tlut.asm           # Assembly test program
+├── doc/
+│   └── paper.pdf               # Full technical paper
+└── README.md
 ```
 
-## Generación del `firmware.hex`
+## Getting Started
 
-### Método 1: Usando RARS (Recomendado para Assembly)
+### Prerequisites
+- **AMD Vivado 2022.1** or later
+- **RISC-V toolchain** (for firmware compilation)
+- **Target FPGA:** AMD Kria KV260 (XCZU5EV)
 
-#### Paso 1: Configurar RARS
--Abrir RARS
--Ir a Settings → Memory Configuration
--Seleccionar "Compact, Text at Address 0"
--Click en "Apply and Close"
-Esto debido a que el procesador inicia la ejecución en `PROGADDR_RESET = 0x00000000`
+### Simulation
 
-#### Paso 2: Escribir o cargar el código Assembly
-
-#### Paso 3: Ensamblar en RARS
-
-- File → Open → Seleccionar tu archivo `.asm`
-- Presionar F3 o click en Assemble
-- Verificar que no hay errores en la consola
-
-#### Paso 4: Exportar a .hex
-
-- File → Dump Memory → Hexadecimal Text
-- Guardar como `firmware.hex`
-
-### Método 2: Usando RISC-V Toolchain (Para código en C)
-
-#### Paso 1: Escribir código en C
-- Crear código en C (como ejemplo se usará uno llamado hello.c)
-
-#### Paso 2: Compilar a .elf
+1. **Open Vivado project:**
 ```bash
-riscv32-unknown-elf-gcc -march=rv32imfd -mabi=ilp32d -Os -ffreestanding -nostdlib \
-    -o hello.elf start.S hello.c irq.c sieve.c multest.c stats.c print.c \
-    -Wl,-Bstatic,-T,riscv.ld,--strip-debug -lgcc
-```
-##### Archivos necesarios del repositorio PicoRV32 
-- `Start.S`- código de inicio
-- `riscv.ld`- Linker script (fue modificado para que generará el texto en address 0)
-- Otros archivos auxiliares según necesidad
-
-#### Paso 3: Convertir a binario
-```bash
-riscv32-unknown-elf-objcopy -O binary hello.elf hello.bin
+   vivado project.xpr
 ```
 
-#### Paso 4: Generar .hex con makehex.py
-```bash
-python3 makehex.py hello.bin 32768 > firmware.hex
+2. **Run behavioral simulation:**
+   - Set `tb_system` as top module
+   - Run simulation for 2ms (covers all test cases)
+
+3. **Expected output:**
+```
+   [235000] SIGMOID executed: input=0x20
+   [295000] T-LUT result: output=0x71
+   SUCCESS: Test completed
 ```
 
-### Parámetros
-- `hello.bin` - Archivo binario de entrada
-- 32768 - Tamaño en palabras de 32 bits (128 KB = 32768 palabras)
-- `firmware.hex` - Archivo de salida
-- Nota: El script makehex.py está incluido en el repositorio de PicoRV32 en `/firmware/makehex.py`
+### FPGA Synthesis
 
-## Referencias
+1. **Set synthesis options:**
+   - Target device: xck26-sfvc784-2LV-c
+   - Target frequency: 100 MHz
 
-- PicoRV32: https://github.com/YosysHQ/picorv32
-- RARS Simulator: https://github.com/TheThirdOne/rars
-- RISC-V GNU Toolchain: https://github.com/riscv-collab/riscv-gnu-toolchain
+2. **Run synthesis and implementation:**
+```tcl
+   launch_runs synth_1
+   wait_on_run synth_1
+   launch_runs impl_1
+   wait_on_run impl_1
+```
 
-## Autor
-- Cordero Zuñiga Gerson Adrian
-- Loasiga Tellez Keilin Tatiana
-- Miranda Gonzalez David Alberto
-- Reyes Vargas Luis Diego
-- Instituto Tecnológico de Costa Rica Campus San Carlos
-- 08/11/2025
+3. **View reports:**
+   - Resource utilization: `reports/utilization.rpt`
+   - Timing analysis: `reports/timing_summary.rpt`
+   - Power analysis: `reports/power.rpt`
+
+## Performance Results
+
+### Resource Utilization (AMD Kria KV260)
+| Component | CLB LUTs | Registers | CARRY8 |
+|-----------|----------|-----------|--------|
+| Complete System | 3,986 (3.4%) | 5,596 (2.4%) | 67 |
+| PicoRV32 | 1,562 | 1,068 | 66 |
+| T-LUT Wrapper | 2,401 | 4,494 | 1 |
+| LUT Bank | 2,368 | 4,424 | 1 |
+
+### Timing Performance
+- **Target frequency:** 100 MHz
+- **Achieved WNS:** 5.274 ns
+- **Maximum frequency:** ~211 MHz
+- **Instruction latency:** 6 clock cycles (60 ns @ 100 MHz)
+
+### Accuracy
+| Function | Test Points | Max Error | Avg Error |
+|----------|-------------|-----------|-----------|
+| Sigmoid | 193 | 1.56% | 0.41% |
+| Tanh | 193 | 1.87% | 0.53% |
+| Exp | 209 | 1.95% | 0.62% |
+
+### Speedup vs Software
+| Function | Software (μs) | T-LUT (μs) | Speedup |
+|----------|---------------|------------|---------|
+| sigmoid(x) | 127.3 | 12.4 | 10.27× |
+| tanh(x) | 134.8 | 12.4 | 10.87× |
+| exp(x) | 98.6 | 12.4 | 7.95× |
+
+## Custom Instruction Usage
+
+### Assembly Example
+```assembly
+# Load input value (Q4.4 format)
+li a0, 0x20        # Input = 2.0 in Q4.4
+
+# Execute custom instructions
+.word 0x00050A8B   # SIGMOID a1, a0
+.word 0x0005160B   # TANH a2, a0  
+.word 0x0005268B   # EXP a3, a0
+
+# Results in a1, a2, a3 (Q1.7 format)
+```
+
+### Software Workflow
+Since RARS doesn't recognize custom instructions:
+1. Write assembly with `nop` placeholders
+2. Assemble to hex: `riscv32-unknown-elf-as -o program.o program.s`
+3. Extract hex: `riscv32-unknown-elf-objcopy -O binary program.o program.bin`
+4. Manually replace `0x00000013` (nop) with custom opcodes
+
+## Future Work
+
+- **Dynamic LUT loading:** Add `LOADD`/`LOADE` instructions for runtime reconfiguration
+- **Unified memory:** Migrate to single reconfigurable bank for 67% memory savings
+- **Parallel execution:** Multi-table design for higher throughput
+- **Extended precision:** Support for tighter error bounds
+- **Additional functions:** Swish, Mish, GELU activation functions
+
+## Authors
+
+- David Miranda-Gonzalez
+- Luis D. Reyes-Vargas
+- Gerson Cordero-Zuñiga
+- Keilin Loásiga-Téllez
+- Roger Morales-Monge
+- Emilio Soto-Porras
+- Luis G. León-Vega
+- Jorge Castro-Godínez
+
+**Institution:** Instituto Tecnológico de Costa Rica, San Carlos Campus
+
+## License
+
+This project is part of academic research at TEC Costa Rica.
